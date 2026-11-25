@@ -4,14 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>План посещения — Музей рядом · V12</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <p>Музей рядом · V12</p>
         <nav>
             <a href="index.html">Главная</a>
-            <a href="../catalog1.html">Каталог</a>
+            <a href="catalog1.html">Каталог</a>
         </nav>
     </header>
 
@@ -68,13 +68,13 @@
     </main>
 
     <!-- Подключение скрипта для формы -->
-    <script src="../form.js" defer></script>
-<script>
-  if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("./sw.js").catch((error) => {
-      console.error("Не удалось зарегистрировать service worker:", error);
-    });
-  }
-</script>
+    <script src="form.js" defer></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./sw.js").catch((error) => {
+          console.error("Не удалось зарегистрировать service worker:", error);
+        });
+      }
+    </script>
 </body>
 </html>
