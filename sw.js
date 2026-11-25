@@ -1,4 +1,4 @@
-const VERSION = "v2";
+const VERSION = "v3";
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = `variantnn-web:${SCOPE}:`;
 const CACHE_NAME = CACHE_PREFIX + VERSION;
@@ -6,16 +6,14 @@ const CACHE_NAME = CACHE_PREFIX + VERSION;
 const FILES = [
   "./",
   "./index.html",
-  "./catalog.html",
+  "./catalog1.html",
   "./form.html",
   "./style.css",
   "./catalog.js",
   "./catalog-page.js",
   "./form.js",
-  "./form-handler.js",
-  "./images/item1.png",
-  "./images/item2.png",
-  "./images/item3.png"
+  "./form-handler.js"
+  // Картинки не добавляем, так как их нет на GitHub
 ];
 
 self.addEventListener("install", (event) => {
