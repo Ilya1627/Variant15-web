@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Музей рядом · V12</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <p>Музей рядом · V12</p>
+        <nav>
+            <a href="../catalog1.html">Каталог</a>
+            <a href="../form.html">Форма</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <h1>Откройте историю города</h1>
+        <p>Учебная версия 1</p>
+
+        <!-- Элементы для работы с DOM -->
+        <p id="status" role="status"></p>
+        <button id="show-names" type="button">Показать названия</button>
+        <ul id="names"></ul>
+
+        <p>Три выставки для первого знакомства.</p>
+        <p>Три предложения для выбора. Три выставки для первого знакомства.</p>
+
+        <img src="../images/item1.png" alt="Свет и цвет" width="280">
+
+        <p>
+            <a href="../catalog1.html">Открыть каталог</a><br>
+            <a href="../form.html">Выбрать посещение</a>
+        </p>
+
+        <p>Учебный прототип · Вариант 12</p>
+    </main>
+
+    <script src="../catalog.js" defer></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch((error) => {
+      console.error("Не удалось зарегистрировать service worker:", error);
+    });
+  }
+</script>
+</body>
+</html>
