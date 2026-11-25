@@ -40,7 +40,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const request = event.request;
-  if (request.method !== "GET" || !request.url.startsWith(SCOPE)) return;
+  if (request.method !== "GET" || !request.url.startsWith(SCOPE)) return;   
 
   event.respondWith(
     caches.open(CACHE_NAME).then(async (cache) => {
