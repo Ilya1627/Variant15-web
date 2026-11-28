@@ -11,9 +11,7 @@ const FILES = [
   "./style.css",
   "./catalog.js",
   "./catalog-page.js",
-  "./form.js",
-  "./form-handler.js"
-  // Картинки не добавляем, так как их нет на GitHub
+  "./form.js"
 ];
 
 self.addEventListener("install", (event) => {

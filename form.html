@@ -60,19 +60,14 @@
 
             <button type="submit">Выбрать посещение</button>
 
+            <!-- Сюда выводится результат -->
             <p id="result" role="status" aria-live="polite" style="font-weight: bold; margin-top: 15px;"></p>
         </form>
 
         <p><a href="index.html">Назад</a></p>
     </main>
 
+    <!-- Подключение скрипта -->
     <script src="form.js" defer></script>
-    <script>
-      if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.register("./sw.js").catch((error) => {
-          console.error("Не удалось зарегистрировать service worker:", error);
-        });
-      }
-    </script>
 </body>
 </html>
