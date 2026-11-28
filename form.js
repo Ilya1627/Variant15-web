@@ -12,8 +12,8 @@ function getResult(quantityText, unitAmount, extraAmount) {
   return "Итого: " + (unitAmount * quantity + extraAmount);
 }
 
-const unitValue = 500; // Цена игрушки
-const extraValue = 200; // Доставка
+const unitValue = 500; // Цена одной игрушки
+const extraValue = 200; // Фиксированная доставка
 
 const form = document.querySelector("form");
 const result = document.querySelector("#result");
