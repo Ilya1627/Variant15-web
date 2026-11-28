@@ -3,12 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>План посещения — Музей рядом · V12</title>
+    <title>Заказ — Магазин игрушек</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <p>Музей рядом · V12</p>
+        <p>Магазин игрушек</p>
         <nav>
             <a href="index.html">Главная</a>
             <a href="catalog1.html">Каталог</a>
@@ -16,58 +16,56 @@
     </header>
 
     <main class="page">
-        <h1>План посещения</h1>
-        <p>Учебная форма. Данные пока не сохраняются.</p>
-        <p>Учебная версия 2</p>
+        <h1>Оформление заказа</h1>
+        <p>Выберите игрушку и укажите количество.</p>
+        <p>Экзаменационная версия</p>
 
         <form class="request-form" method="get">
             <p class="form-field">
-                <label for="duration">Длительность визита</label>
-                <span>Короткая</span>
-                <input id="duration" name="duration" type="range" min="1" max="5" step="1" value="4">
-                <span>Подробная</span>
+                <label for="duration">Срочность доставки</label>
+                <span>Обычная</span>
+                <input id="duration" name="duration" type="range" min="1" max="5" step="1" value="3">
+                <span>Срочная</span>
             </p>
 
             <p class="form-field">
-                <label for="wishes">Пожелания к визиту</label>
-                <textarea id="wishes" name="wishes" rows="4" placeholder="Опишите ваши пожелания"></textarea>
+                <label for="wishes">Пожелания к заказу</label>
+                <textarea id="wishes" name="wishes" rows="4" placeholder="Укажите адрес или пожелания"></textarea>
             </p>
 
             <p class="form-field">
-                <label for="exhibition">Название выставки</label>
+                <label for="exhibition">Выберите игрушку</label>
                 <select id="exhibition" name="exhibition" required>
                     <option value="">Выберите из списка</option>
-                    <option value="light">Свет и цвет</option>
-                    <option value="city">Старый город</option>
-                    <option value="crafts">Мир ремёсел</option>
+                    <option value="bear">Плюшевый мишка</option>
+                    <option value="lego">Конструктор</option>
+                    <option value="doll">Кукла</option>
                 </select>
             </p>
 
             <p class="form-field">
-                <label for="visitors">Количество посетителей</label>
-                <input id="visitors" name="visitors" type="number" min="1" step="1" value="4" required>
+                <label for="visitors">Количество (шт.)</label>
+                <input id="visitors" name="visitors" type="number" min="1" step="1" value="1" required>
             </p>
 
             <p>
                 <input id="audioguide" name="audioguide" type="checkbox" value="yes">
-                <label for="audioguide">Нужен аудиогид</label>
+                <label for="audioguide">Нужна подарочная упаковка</label>
             </p>
 
             <p>
-                <input id="guide" name="guide" type="checkbox" value="yes" checked>
-                <label for="guide">Нужен экскурсовод</label>
+                <input id="guide" name="guide" type="checkbox" value="yes">
+                <label for="guide">Нужна доставка курьером</label>
             </p>
 
-            <button type="submit">Выбрать посещение</button>
+            <button type="submit">Рассчитать стоимость</button>
 
-            <!-- Сюда выводится результат -->
             <p id="result" role="status" aria-live="polite" style="font-weight: bold; margin-top: 15px;"></p>
         </form>
 
         <p><a href="index.html">Назад</a></p>
     </main>
 
-    <!-- Подключение скрипта -->
     <script src="form.js" defer></script>
 </body>
 </html>

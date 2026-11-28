@@ -3,22 +3,22 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Выставки — Музей рядом · V12</title>
+    <title>Каталог — Магазин игрушек</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <p>Музей рядом · V12</p>
+        <p>Магазин игрушек</p>
         <nav>
             <a href="index.html">Главная</a>
-            <a href="form.html">Форма</a>
+            <a href="form.html">Заказ</a>
         </nav>
     </header>
 
     <main class="page">
-        <h1>Выставки</h1>
+        <h1>Каталог игрушек</h1>
         <p>Выберите одну из трёх позиций.</p>
-        <p>Учебная версия 2</p>
+        <p>Экзаменационная версия</p>
 
         <p class="form-field">
             <label for="search">Поиск по названию</label>
@@ -31,12 +31,5 @@
     </main>
 
     <script src="catalog-page.js" defer></script>
-    <script>
-      if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.register("./sw.js").catch((error) => {
-          console.error("Не удалось зарегистрировать service worker:", error);
-        });
-      }
-    </script>
 </body>
 </html>

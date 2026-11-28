@@ -1,51 +1,48 @@
-// ============================================================
-// catalog-page.js — Вывод и фильтрация каталога (Пара 25)
-// ============================================================
-
-// 1. Массив данных (перенесен из catalog.js)
 const catalog = [
   {
     position: 1,
-    name: "SpaceX",
-    specs: "2002 · Космические ракеты",
-    description: "Аэрокосмическая компания, разрабатывающая ракеты Falcon и корабль Starship."
+    name: "Плюшевый мишка",
+    specs: "Мягкая игрушка · 30 см",
+    description: "Классический коричневый медведь с красным бантом. Гипоаллергенный материал.",
+    image: "images/bear.png"
   },
   {
     position: 2,
-    name: "Tesla",
-    specs: "2003 · Электромобили",
-    description: "Производитель электромобилей и систем хранения энергии. Маск возглавил компанию в 2004 году."
+    name: "Юла",
+    specs: "Развивающая игрушка · 15 см",
+    description: "Яркий разноцветный волчок. Развивает координацию движений.",
+    image: "images/spinner.png"
   },
   {
     position: 3,
-    name: "Neuralink",
-    specs: "2016 · Нейроинтерфейсы",
-    description: "Компания разрабатывает интерфейсы «мозг-компьютер» для помощи людям с ограничениями здоровья."
+    name: "Неваляшка",
+    specs: "Музыкальная игрушка · 20 см",
+    description: "Веселая неваляшка, которая всегда возвращается в вертикальное положение.",
+    image: "images/roly-poly.png"
   }
 ];
 
-// 2. Функция фильтрации (перенесена из catalog.js)
 function filterByText(items, query) {
   const normalized = query.trim().toLowerCase();
-  if (normalized === "") {
-    return items;
-  }
+  if (normalized === "") return items;
   return items.filter(item => item.name.toLowerCase().includes(normalized));
 }
 
-// 3. Находим элементы на странице
 const catalogList = document.querySelector("#catalog-list");
 const statusText = document.querySelector("#status");
+const searchInput = document.querySelector("#search");
 
-// 4. Функция отрисовки карточек
 function renderCatalog(items) {
-  // Очищаем контейнер перед новым выводом
   catalogList.replaceChildren();
 
-  // Создаем карточки для каждого элемента
   for (const item of items) {
     const card = document.createElement("article");
     card.className = "card";
+
+    const img = document.createElement("img");
+    img.src = item.image;
+    img.alt = item.name;
+    img.width = 280;
 
     const title = document.createElement("h2");
     title.textContent = item.name;
@@ -58,14 +55,10 @@ function renderCatalog(items) {
     description.className = "description";
     description.textContent = item.description;
 
-    // Собираем карточку: заголовок, характеристика, описание
-    card.append(title, specs, description);
-
-    // Добавляем карточку в контейнер
+    card.append(img, title, specs, description);
     catalogList.append(card);
   }
 
-  // Обновляем статус (счетчик)
   if (items.length === 0) {
     statusText.textContent = "Ничего не найдено";
   } else {
@@ -73,11 +66,7 @@ function renderCatalog(items) {
   }
 }
 
-// 5. Первый вывод всех карточек при загрузке
 renderCatalog(catalog);
-
-// 6. Обработчик события для поиска
-const searchInput = document.querySelector("#search");
 
 searchInput.addEventListener("input", function () {
   const found = filterByText(catalog, searchInput.value);
